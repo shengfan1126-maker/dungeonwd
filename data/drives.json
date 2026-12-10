@@ -1,0 +1,557 @@
+{
+  "version": 1,
+  "language": "zh-TW",
+  "note": "50 個驅動，依《非凡世界》d100 表順序；goal_zh 為摘要改寫。創角改用驅動時挑或擲兩個；節次結束完成驅動目標標記 1 XP。",
+  "drives": [
+    {
+      "id": "drive.accord",
+      "name_en": "Accord",
+      "name_zh": "和睦",
+      "goal_zh": "在異族身上找到美德",
+      "d100": [
+        1,
+        2
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.antiquity",
+      "name_en": "Antiquity",
+      "name_zh": "古物",
+      "goal_zh": "取得古老、失落或魔法之物",
+      "d100": [
+        3,
+        4
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.artistry",
+      "name_en": "Artistry",
+      "name_zh": "藝術",
+      "goal_zh": "體驗美麗或優雅之事",
+      "d100": [
+        5,
+        6
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.champion",
+      "name_en": "Champion",
+      "name_zh": "榮譽鬥士",
+      "goal_zh": "選擇榮譽而非私利",
+      "d100": [
+        7,
+        8
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.conquest",
+      "name_en": "Conquest",
+      "name_zh": "征服",
+      "goal_zh": "證明勝過某掌權者",
+      "d100": [
+        9,
+        10
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.contempt",
+      "name_en": "Contempt",
+      "name_zh": "輕蔑",
+      "goal_zh": "以粗野舉止冒犯 NPC",
+      "d100": [
+        11,
+        12
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.courage",
+      "name_en": "Courage",
+      "name_zh": "勇氣",
+      "goal_zh": "帶領他人克服恐懼疑慮而行動",
+      "d100": [
+        13,
+        14
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.crusade",
+      "name_en": "Crusade",
+      "name_zh": "聖戰",
+      "goal_zh": "率領他人投入正義之戰",
+      "d100": [
+        15,
+        16
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.cultivation",
+      "name_en": "Cultivation",
+      "name_zh": "培育",
+      "goal_zh": "幫助某人成長學習",
+      "d100": [
+        17,
+        18
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.cunning",
+      "name_en": "Cunning",
+      "name_zh": "狡計",
+      "goal_zh": "設局並從中得利",
+      "d100": [
+        19,
+        20
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.daredevil",
+      "name_en": "Daredevil",
+      "name_zh": "亡命之徒",
+      "goal_zh": "無計畫躍入險境",
+      "d100": [
+        21,
+        22
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.defiance",
+      "name_en": "Defiance",
+      "name_zh": "反抗",
+      "goal_zh": "對抗惡霸或暴君",
+      "d100": [
+        23,
+        24
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.discovery",
+      "name_en": "Discovery",
+      "name_zh": "探究",
+      "goal_zh": "揭開謎團的一部分",
+      "d100": [
+        25,
+        26
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.dominance",
+      "name_en": "Dominance",
+      "name_zh": "支配",
+      "goal_zh": "以威脅暴力脅迫他人",
+      "d100": [
+        27,
+        28
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.doubt",
+      "name_en": "Doubt",
+      "name_zh": "懷疑",
+      "goal_zh": "質疑自己的信仰／誓言／教團",
+      "d100": [
+        29,
+        30
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.drama",
+      "name_en": "Drama",
+      "name_zh": "挑撥",
+      "goal_zh": "挑起他人間衝突",
+      "d100": [
+        31,
+        32
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.fame",
+      "name_en": "Fame",
+      "name_zh": "名聲",
+      "goal_zh": "確保別人傳頌你的名字",
+      "d100": [
+        33,
+        34
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.fellowship",
+      "name_en": "Fellowship",
+      "name_zh": "同袍",
+      "goal_zh": "以技藝幫助有需要的人",
+      "d100": [
+        35,
+        36
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.firebrand",
+      "name_en": "Firebrand",
+      "name_zh": "煽動者",
+      "goal_zh": "散播危險新思想",
+      "d100": [
+        37,
+        38
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.flagellation",
+      "name_en": "Flagellation",
+      "name_zh": "自責",
+      "goal_zh": "坦承自己的不足",
+      "d100": [
+        39,
+        40
+      ],
+      "source": "Uncommon World（出處縮寫：JH）"
+    },
+    {
+      "id": "drive.freedom",
+      "name_en": "Freedom",
+      "name_zh": "自由",
+      "goal_zh": "解放某人於實質或象徵束縛",
+      "d100": [
+        41,
+        42
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.gigantic_mirth",
+      "name_en": "Gigantic Mirth",
+      "name_zh": "縱情歡鬧",
+      "goal_zh": "因過度放縱惹麻煩",
+      "d100": [
+        43,
+        44
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.heritage",
+      "name_en": "Heritage",
+      "name_zh": "傳統",
+      "goal_zh": "以奇特習俗儀式惹惱他人",
+      "d100": [
+        45,
+        46
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.honor",
+      "name_en": "Honor",
+      "name_zh": "榮譽",
+      "goal_zh": "信守對 NPC 的承諾",
+      "d100": [
+        47,
+        48
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.hope",
+      "name_en": "Hope",
+      "name_zh": "希望",
+      "goal_zh": "給需要的人希望或鼓舞",
+      "d100": [
+        49,
+        50
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.inquisition",
+      "name_en": "Inquisition",
+      "name_zh": "糾察",
+      "goal_zh": "揭露他人的過失或謊言",
+      "d100": [
+        51,
+        52
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.judgment",
+      "name_en": "Judgment",
+      "name_zh": "審判",
+      "goal_zh": "拒絕對罪犯或異端施慈悲",
+      "d100": [
+        53,
+        54
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.mercy",
+      "name_en": "Mercy",
+      "name_zh": "慈悲",
+      "goal_zh": "終結某人某物的痛苦",
+      "d100": [
+        55,
+        56
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.mystery",
+      "name_en": "Mystery",
+      "name_zh": "神秘",
+      "goal_zh": "迴避他人對你所作所為的探問",
+      "d100": [
+        57,
+        58
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.mythos",
+      "name_en": "Mythos",
+      "name_zh": "秘史",
+      "goal_zh": "發現失落的知識",
+      "d100": [
+        59,
+        60
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.naturalist",
+      "name_en": "Naturalist",
+      "name_zh": "博物學者",
+      "goal_zh": "幫助動物或荒野精靈",
+      "d100": [
+        61,
+        62
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.nature_claims_all",
+      "name_en": "Nature Claims All",
+      "name_zh": "萬物終歸自然",
+      "goal_zh": "摧毀文明的象徵",
+      "d100": [
+        63,
+        64
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.no_quarter",
+      "name_en": "No Quarter",
+      "name_zh": "絕不留情",
+      "goal_zh": "殺死手無寸鐵或已投降的敵人",
+      "d100": [
+        65,
+        66
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.peace",
+      "name_en": "Peace",
+      "name_zh": "和平",
+      "goal_zh": "不流血化解衝突",
+      "d100": [
+        67,
+        68
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.pride",
+      "name_en": "Pride",
+      "name_zh": "傲氣",
+      "goal_zh": "拒絕有失身分的請求或命令",
+      "d100": [
+        69,
+        70
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.primal",
+      "name_en": "Primal",
+      "name_zh": "原初",
+      "goal_zh": "摒棄文明慣例",
+      "d100": [
+        71,
+        72
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.renewal",
+      "name_en": "Renewal",
+      "name_zh": "復甦",
+      "goal_zh": "為自然界奪回某物",
+      "d100": [
+        73,
+        74
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.romance",
+      "name_en": "Romance",
+      "name_zh": "浪漫",
+      "goal_zh": "與他人共享激情時刻",
+      "d100": [
+        75,
+        76
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.ruthless",
+      "name_en": "Ruthless",
+      "name_zh": "無情",
+      "goal_zh": "拒絕對敵人施慈悲",
+      "d100": [
+        77,
+        78
+      ],
+      "source": "Uncommon World（出處縮寫：YAFPH）"
+    },
+    {
+      "id": "drive.sacrifice",
+      "name_en": "Sacrifice",
+      "name_zh": "犧牲",
+      "goal_zh": "為治療他人讓自己涉險",
+      "d100": [
+        79,
+        80
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.sagely",
+      "name_en": "Sagely",
+      "name_zh": "賢者",
+      "goal_zh": "教導他人你族人的處世之道",
+      "d100": [
+        81,
+        82
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.science",
+      "name_en": "Science!",
+      "name_zh": "科學！",
+      "goal_zh": "弄清新事物如何運作",
+      "d100": [
+        83,
+        84
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.shepherd",
+      "name_en": "Shepherd",
+      "name_zh": "牧者",
+      "goal_zh": "為幫助他人讓自己涉險",
+      "d100": [
+        85,
+        86
+      ],
+      "source": "Uncommon World（出處縮寫：UD）"
+    },
+    {
+      "id": "drive.slayer_of_the_weird",
+      "name_en": "Slayer of the Weird",
+      "name_zh": "詭物獵手",
+      "goal_zh": "消滅非自然威脅",
+      "d100": [
+        87,
+        88
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.tenacity",
+      "name_en": "Tenacity",
+      "name_zh": "堅韌",
+      "goal_zh": "儘管反對或災難仍不放棄",
+      "d100": [
+        89,
+        90
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.trickery",
+      "name_en": "Trickery",
+      "name_zh": "詭詐",
+      "goal_zh": "讓某人依錯誤資訊行動",
+      "d100": [
+        91,
+        92
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.triumph",
+      "name_en": "Triumph",
+      "name_zh": "凱旋",
+      "goal_zh": "擊敗強敵證明價值",
+      "d100": [
+        93,
+        94
+      ],
+      "source": "Uncommon World（出處縮寫：WoA）"
+    },
+    {
+      "id": "drive.truth",
+      "name_en": "Truth",
+      "name_zh": "真相",
+      "goal_zh": "找出並揭穿謊言",
+      "d100": [
+        95,
+        96
+      ],
+      "source": "Uncommon World（出處縮寫：JH）"
+    },
+    {
+      "id": "drive.victory",
+      "name_en": "Victory",
+      "name_zh": "勝利",
+      "goal_zh": "單挑擊敗值得一戰的對手",
+      "d100": [
+        97,
+        98
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    },
+    {
+      "id": "drive.wonder",
+      "name_en": "Wonder",
+      "name_zh": "驚奇",
+      "goal_zh": "帶某人看極美之處／物",
+      "d100": [
+        99,
+        100
+      ],
+      "source": "Uncommon World（出處縮寫：HBW）"
+    }
+  ]
+}

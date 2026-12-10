@@ -1,0 +1,717 @@
+{
+  "version": 2,
+  "language": "zh-TW",
+  "moves": [
+    {
+      "id": "move.aid",
+      "glossary_id": "move.aid",
+      "name_en": "Aid",
+      "name_zh": "援助",
+      "category": "basic",
+      "stat": "none",
+      "trigger": "幫助另一名即將擲骰的角色。",
+      "outcomes": {
+        "10+": "對方取得優勢；你共同承擔風險、代價與後果。",
+        "7-9": "同左（此動作本身不擲骰）。",
+        "6-": "不適用；後果由被援助的動作決定。"
+      },
+      "source": "Uncommon World",
+      "roll": false
+    },
+    {
+      "id": "move.defy_danger",
+      "glossary_id": "move.defy_danger",
+      "name_en": "Defy Danger",
+      "name_zh": "挑戰危險",
+      "category": "basic",
+      "stat": "any",
+      "trigger": "危險逼近、賭注很高，你仍採取行動，且沒有更貼切的動作。",
+      "outcomes": {
+        "10+": "漂亮地辦到，結果如你所願。",
+        "7-9": "辦得到，但要接受較差的成功、代價或後果，或在其中抉擇。",
+        "6-": "GM 做出強硬動作；標記 XP。"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.discern_realities",
+      "glossary_id": "move.discern_realities",
+      "name_en": "Discern Realities",
+      "name_zh": "洞察真相",
+      "category": "basic",
+      "stat": "wis",
+      "trigger": "仔細研究一個狀況或一個人，向 GM 尋求洞見。",
+      "outcomes": {
+        "10+": "從問題清單向 GM 問 3 個問題；依答案行動時取得優勢。",
+        "7-9": "問 1 個問題；依答案行動時取得優勢。",
+        "6-": "GM 揭露不妙的真相或推進威脅；標記 XP。"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.flashback",
+      "glossary_id": "move.flashback",
+      "name_en": "Flashback",
+      "name_zh": "往事回溯",
+      "category": "basic",
+      "stat": "int",
+      "trigger": "宣稱自己過去做過某件未曾宣告、能影響現況的事，且 GM 同意。",
+      "outcomes": {
+        "10+": "事情就如你所說。",
+        "7-9": "大致成立，但 GM 加入複雜狀況或代價。",
+        "6-": "情況早已改變，你現在才發現；標記 XP。"
+      },
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.interfere",
+      "glossary_id": "move.interfere",
+      "name_en": "Interfere",
+      "name_zh": "干擾",
+      "category": "basic",
+      "stat": "any",
+      "trigger": "試圖破壞另一名 PC 的行動，雙方都不退讓，且對方玩家同意。",
+      "outcomes": {
+        "10+": "對方選擇：照做但取得劣勢，或讓步改變做法。",
+        "7-9": "對方同樣二選一，但你也失去平衡、暴露或陷入脆弱處境。",
+        "6-": "你的干擾失敗，GM 推進後果；標記 XP。"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.mark_xp",
+      "glossary_id": "move.mark_xp",
+      "name_en": "Mark XP",
+      "name_zh": "標記經驗值",
+      "category": "basic",
+      "stat": "none",
+      "trigger": "擲出 6−，或被其他規則指示時。",
+      "outcomes": {
+        "10+": "記錄獲得 1 點 XP。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World",
+      "roll": false
+    },
+    {
+      "id": "move.parley",
+      "glossary_id": "move.parley",
+      "name_en": "Parley",
+      "name_zh": "交涉",
+      "category": "basic",
+      "stat": "cha",
+      "trigger": "對 NPC 施壓或利誘，要求對方做或不做某事，且對方有理由抗拒。",
+      "outcomes": {
+        "10+": "對方照做，或透露說服他們最簡單的方法。",
+        "7-9": "對方透露一件能說服他們的事，但多半代價高、麻煩或令人反感。",
+        "6-": "對方拒絕或反將一軍；標記 XP。"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.push_yourself",
+      "glossary_id": "move.push_yourself",
+      "name_en": "Push Yourself",
+      "name_zh": "全力以赴",
+      "category": "basic",
+      "stat": "none",
+      "trigger": "把全部力氣灌注在單一行動上。",
+      "outcomes": {
+        "10+": "標記一個自選的虛弱狀態，取得優勢；該狀態不影響這次擲骰。",
+        "7-9": "同左（此動作本身不擲骰）。",
+        "6-": "不適用。"
+      },
+      "source": "Uncommon World",
+      "roll": false
+    },
+    {
+      "id": "move.spout_lore",
+      "glossary_id": "move.spout_lore",
+      "name_en": "Spout Lore",
+      "name_zh": "滔滔不絕",
+      "category": "basic",
+      "stat": "int",
+      "trigger": "回想與眼前主題有關的知識，並說明知識來源；GM 不買帳知識來源時不擲，視為所知不多。",
+      "outcomes": {
+        "10+": "GM 告訴你一項相關事實，或請你自己建立一項。",
+        "7-9": "你想起一些事，但在驗證前不知道真假。",
+        "6-": "GM 做出動作；標記 XP。（原書未明寫，此為推定）"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.struggle_as_one",
+      "glossary_id": "move.struggle_as_one",
+      "name_en": "Struggle as One",
+      "name_zh": "齊心協力",
+      "category": "basic",
+      "stat": "any",
+      "trigger": "GM 要求全隊一起挑戰危險時，說明你如何應對。",
+      "outcomes": {
+        "10+": "你撐住自己那份，還能救一個陷入困境的人（需說明做法）。",
+        "7-9": "你撐住自己該撐的那份。",
+        "6-": "你陷入困境；若有人救你，不標記 XP，否則標記 XP。"
+      },
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.take_advantage",
+      "glossary_id": "move.take_advantage",
+      "name_en": "Take Advantage / Disadvantage",
+      "name_zh": "取得優勢／劣勢",
+      "category": "basic",
+      "stat": "none",
+      "trigger": "其他動作給予優勢或劣勢時。",
+      "outcomes": {
+        "10+": "優勢：擲 3d6 取最高兩顆；劣勢：擲 3d6 取最低兩顆。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World",
+      "roll": false
+    },
+    {
+      "id": "move.deal_damage",
+      "glossary_id": "move.deal_damage",
+      "name_en": "Deal Damage",
+      "name_zh": "造成傷害",
+      "category": "combat",
+      "stat": "damage",
+      "trigger": "傷害敵人，但沒有當場殺死對方。",
+      "outcomes": {
+        "10+": "擲傷害骰，扣除護甲與掩蔽後扣 HP；每名協助的隨從/NPC 使傷害 +1。",
+        "7-9": "同左（傷害骰不分成功等級）。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World",
+      "roll": false
+    },
+    {
+      "id": "move.defend",
+      "glossary_id": "move.defend",
+      "name_en": "Defend",
+      "name_zh": "防禦",
+      "category": "combat",
+      "stat": "con",
+      "trigger": "擺出防禦姿態，或衝上前保護某人某物。",
+      "outcomes": {
+        "10+": "獲得 3 點持點，之後花在不同選項上：代受傷害、減半、引開注意、以劣勢反擊。",
+        "7-9": "獲得 1 點持點。",
+        "6-": "防線被突破，GM 推進威脅；標記 XP。轉攻或威脅消失時失去剩餘持點。"
+      },
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.give_chase",
+      "glossary_id": "move.give_chase",
+      "name_en": "Give Chase",
+      "name_zh": "追擊",
+      "category": "combat",
+      "stat": "choice:dex,con,wis",
+      "trigger": "追捕獵物：比速度用 DEX、比耐力用 CON、追蹤用 WIS。",
+      "outcomes": {
+        "10+": "把獵物逼入死角，或在開闊處逮住。",
+        "7-9": "獵物選一：只剩最後障礙、躲藏起來難以接近、或回身反撲。",
+        "6-": "獵物逃脫或局面反轉；標記 XP。"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.hack_and_slash",
+      "glossary_id": "move.hack_and_slash",
+      "name_en": "Hack & Slash",
+      "name_zh": "近戰攻擊",
+      "category": "combat",
+      "stat": "str",
+      "trigger": "在近戰或近距離作戰。",
+      "outcomes": {
+        "10+": "造成傷害，並選一：避開/阻止/反制敵方攻擊，或額外造成 1d6 傷害但承受敵方攻擊。",
+        "7-9": "造成傷害，但同時承受敵方攻擊。",
+        "6-": "敵方攻擊得手，GM 推進後果；標記 XP。"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.last_breath",
+      "glossary_id": "move.last_breath",
+      "name_en": "Last Breath",
+      "name_zh": "最後的呼吸",
+      "category": "combat",
+      "stat": "none",
+      "trigger": "瀕臨死亡，瞥見死亡黑門之後的景象（請描述）。",
+      "outcomes": {
+        "10+": "騙過死神，不再瀕死，但處境依然不妙。",
+        "7-9": "死神提出交易：接受並穩定，或拒絕並越過黑門。",
+        "6-": "命運已定，你被標記為死神所有，GM 會告訴你何時跨過門檻；標記 XP。"
+      },
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.mark_debility",
+      "glossary_id": "move.mark_debility",
+      "name_en": "Mark Debility",
+      "name_zh": "標記虛弱狀態",
+      "category": "combat",
+      "stat": "none",
+      "trigger": "被 GM 或其他動作指示標記虛弱狀態。",
+      "outcomes": {
+        "10+": "記錄受影響屬性：虛弱 −1 STR、顫抖 −1 DEX、疾病 −1 CON、眩暈 −1 INT、困惑 −1 WIS、疤痕 −1 CHA，直到康復數日。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World",
+      "roll": false
+    },
+    {
+      "id": "move.take_damage",
+      "glossary_id": "move.take_damage",
+      "name_en": "Take Damage",
+      "name_zh": "承受傷害",
+      "category": "combat",
+      "stat": "none",
+      "trigger": "受傷或遭受傷害時。",
+      "outcomes": {
+        "10+": "GM 告知傷害與附加效果；扣除護甲後損失等量 HP。HP 歸零則退出戰局，致命傷害則瀕死並擲〈最後的呼吸〉。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World",
+      "roll": false
+    },
+    {
+      "id": "move.volley",
+      "glossary_id": "move.volley",
+      "name_en": "Volley",
+      "name_zh": "齊射",
+      "category": "combat",
+      "stat": "dex",
+      "trigger": "瞄準並遠程攻擊敵人。",
+      "outcomes": {
+        "10+": "射擊路線清楚，造成傷害。",
+        "7-9": "造成傷害，但選一：移動/穩住而陷入危險、以劣勢造成傷害、或連射使彈藥 −1（投擲武器損壞或遺失）。",
+        "6-": "射失並暴露位置或引來反擊；標記 XP。"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.carouse",
+      "glossary_id": "move.carouse",
+      "name_en": "Carouse",
+      "name_zh": "狂歡",
+      "category": "downtime",
+      "stat": "special",
+      "trigger": "凱旋歸來辦盛大派對，花費 100 錢幣或一件貴重物品（每多花一份擲骰 +1）。",
+      "outcomes": {
+        "10+": "從清單選三：結交有用 NPC、聽到機會傳聞、獲得情報、沒被糾纏下咒或欺騙。",
+        "7-9": "選兩項。",
+        "6-": "選一項，但事情鬧得不可收拾；標記 XP。"
+      },
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.end_of_session",
+      "glossary_id": "move.end_of_session",
+      "name_en": "End of Session",
+      "name_zh": "節次結束",
+      "category": "downtime",
+      "stat": "none",
+      "trigger": "一節遊戲結束時，全隊回答三個問題（新發現、造訪/改變地點、克服挑戰）。",
+      "outcomes": {
+        "10+": "每個「是」全員標記 1 XP；完成陣營目標或驅動者再標記 1 XP。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World",
+      "roll": false
+    },
+    {
+      "id": "move.level_up",
+      "glossary_id": "move.level_up",
+      "name_en": "Level Up",
+      "name_zh": "提升等級",
+      "category": "downtime",
+      "stat": "none",
+      "trigger": "有休整時間，XP ≥ 目前等級 +7，且未滿 10 級。",
+      "outcomes": {
+        "10+": "扣除 7+目前等級的 XP，等級 +1；偶數級一項修正 +1（上限 +3），奇數級最大 HP +2；選一個進階動作。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World",
+      "roll": false
+    },
+    {
+      "id": "move.recover",
+      "glossary_id": "move.recover",
+      "name_en": "Recover",
+      "name_zh": "康復",
+      "category": "downtime",
+      "stat": "none",
+      "trigger": "安頓過夜並花數小時休息吃喝；或在安全舒適處休息數日。",
+      "outcomes": {
+        "10+": "過夜治療最大 HP 的一半；休息數日則回滿 HP、清除虛弱狀態，但 GM 推進一條或多條戰線。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World",
+      "roll": false
+    },
+    {
+      "id": "move.steeped_in_lore",
+      "glossary_id": "move.steeped_in_lore",
+      "name_en": "Steeped in Lore",
+      "name_zh": "沉浸傳說",
+      "category": "downtime",
+      "stat": "int",
+      "trigger": "在休整時於圖書館、酒館等情報樞紐篩選傳聞與資訊。",
+      "outcomes": {
+        "10+": "選三：得知貴重寶藏、危險敵人、地區有用情報、調查未被敵人察覺。",
+        "7-9": "選兩項。",
+        "6-": "情報有誤或引來注意；標記 XP。"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.i_know_a_guy",
+      "glossary_id": "move.i_know_a_guy",
+      "name_en": "I Know a Guy",
+      "name_zh": "我認識一個人",
+      "category": "settlement",
+      "stat": "cha",
+      "trigger": "你認識一個幫得上忙的人，說出他的名字。",
+      "outcomes": {
+        "10+": "對方幫得上忙，可能需要給些好處。",
+        "7-9": "選一：對方要你先幫忙、開價很高、不太適合、或不太可信。",
+        "6-": "GM 挑一項，而且還不只如此；標記 XP。"
+      },
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.outstanding_warrants",
+      "glossary_id": "move.outstanding_warrants",
+      "name_en": "Outstanding Warrants",
+      "name_zh": "未結通緝令",
+      "category": "settlement",
+      "stat": "cha",
+      "trigger": "回到曾惹過麻煩的文明地區，由名聲最差者擲骰。",
+      "outcomes": {
+        "10+": "傳聞傳開，人人認得你們，但沒人想告發。",
+        "7-9": "同左，且 GM 選一複雜狀況：逮捕令、懸賞人頭、重要之人陷入困境。",
+        "6-": "麻煩找上門；標記 XP。"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.supply",
+      "glossary_id": "move.supply",
+      "name_en": "Supply",
+      "name_zh": "補給",
+      "category": "settlement",
+      "stat": "cha",
+      "trigger": "尋找特定而罕見的東西，說明向誰打聽，擲 +CHA（常見商品不擲，可直接以市價購買）。",
+      "outcomes": {
+        "10+": "對方知道哪裡找得到，價格公道。",
+        "7-9": "GM 選一：更貴、劣質替代品、要透過中間人、剛被別人買走、或只有替代方案。",
+        "6-": "找不到，還可能惹上麻煩；標記 XP。"
+      },
+      "source": "Uncommon World",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.call_for_assistance",
+      "glossary_id": "move.call_for_assistance",
+      "name_en": "Call for Assistance",
+      "name_zh": "呼叫協助",
+      "category": "follower",
+      "stat": "none",
+      "trigger": "隨從協助你進行需要擲骰的動作。",
+      "outcomes": {
+        "10+": "該次擲骰 +1，但隨從共同承擔風險；若是近戰攻擊或齊射，傷害骰擲兩次取高。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "roll": false
+    },
+    {
+      "id": "move.do_their_thing",
+      "glossary_id": "move.do_their_thing",
+      "name_en": "Do Their Thing",
+      "name_zh": "做他們擅長的事",
+      "category": "follower",
+      "stat": "quality",
+      "trigger": "讓隨從做一件其標籤範圍內、但有風險的事（擲 +品質）。",
+      "outcomes": {
+        "10+": "辦到了，好得符合合理期待。",
+        "7-9": "辦到了，但有未預料的代價、後果或限制。",
+        "6-": "事情搞砸或隨從陷入危險；標記 XP。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.order_follower",
+      "glossary_id": "move.order_follower",
+      "name_en": "Order Follower",
+      "name_zh": "命令隨從",
+      "category": "follower",
+      "stat": "loyalty",
+      "trigger": "命令隨從做危險、有損尊嚴或違背意願的事（擲 +忠誠）。",
+      "outcomes": {
+        "10+": "他們馬上照做。",
+        "7-9": "照做，但 GM 選一：忠誠 −1、大聲抱怨並要求回報、或拖很久才完成。忠誠 −3 時會在有機會時背叛或拋棄你。",
+        "6-": "他們拒絕或局面惡化；標記 XP。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.pay_up",
+      "glossary_id": "move.pay_up",
+      "name_en": "Pay Up",
+      "name_zh": "支付代價",
+      "category": "follower",
+      "stat": "none",
+      "trigger": "滿足隨從的代價（Cost）作為其付出的報償。",
+      "outcomes": {
+        "10+": "忠誠 +1（上限 +3）；雙方都建立過營地前不能再用。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "roll": false
+    },
+    {
+      "id": "move.recruit",
+      "glossary_id": "move.recruit",
+      "name_en": "Recruit",
+      "name_zh": "招募",
+      "category": "follower",
+      "stat": "none",
+      "trigger": "說出要找「一群＿＿＿」或「一名擅長＿＿＿的人」；若 GM 說此地找不到這樣的人，就改條件或上路，否則擲 +無，在當地名聲良好 +1。",
+      "outcomes": {
+        "10+": "雇到他們了（名聲好時擲骰 +1）。",
+        "7-9": "GM 選一：要求更高代價、別處才有人、需先滿足某需求、或對方明顯不理想。",
+        "6-": "沒人出現；標記 XP。"
+      },
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.watch_them_go",
+      "glossary_id": "move.watch_them_go",
+      "name_en": "Watch Them Go",
+      "name_zh": "目送離去",
+      "category": "follower",
+      "stat": "loyalty",
+      "trigger": "隨從的忠誠或處境使他們可能離開時（依《危險荒野》）。",
+      "outcomes": {
+        "10+": "他們留下，關係重新確認。",
+        "7-9": "他們留下但提出條件，或離開但留下有用的東西/消息。",
+        "6-": "他們離去，可能帶走東西或投向他人；標記 XP。"
+      },
+      "source": "The Perilous Wilds",
+      "roll": false
+    },
+    {
+      "id": "move.encumbrance",
+      "glossary_id": "move.encumbrance",
+      "name_en": "Encumbrance",
+      "name_zh": "負重",
+      "category": "travel",
+      "stat": "none",
+      "trigger": "攜帶重量超過負載（Load）。",
+      "outcomes": {
+        "10+": "你處於負重狀態：吵雜、緩慢、燥熱、容易疲倦。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "roll": false
+    },
+    {
+      "id": "move.forage",
+      "glossary_id": "move.forage",
+      "name_en": "Forage",
+      "name_zh": "覓食",
+      "category": "travel",
+      "stat": "wis",
+      "trigger": "花一整天在野外尋找食物，周遭並非貧瘠。",
+      "outcomes": {
+        "10+": "獲得 1d4 份口糧；有陷阱/狩獵知識與裝備再 +1d4。",
+        "7-9": "同左，但先面對 GM 選定的發現或危險。",
+        "6-": "一無所獲或遭遇危險；標記 XP。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.forge_ahead",
+      "glossary_id": "move.forge_ahead",
+      "name_en": "Forge Ahead",
+      "name_zh": "頂風前進",
+      "category": "travel",
+      "stat": "con",
+      "trigger": "頂著惡劣天候的強大阻力繼續前進。",
+      "outcomes": {
+        "10+": "走到體力所能及的最遠處才需休息。",
+        "7-9": "選一：過度透支而虛弱/顫抖/生病、天候重創裝備、或改為原地停留（若有推進，問 GM 位置與天候）。",
+        "6-": "被天候擊退或受困；標記 XP。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.hunker_down",
+      "glossary_id": "move.hunker_down",
+      "name_en": "Hunker Down",
+      "name_zh": "躲避天候",
+      "category": "travel",
+      "stat": "none",
+      "trigger": "找地方躲起來等惡劣天候過去，選一名隊員擲骰。",
+      "outcomes": {
+        "10+": "沒多久天候就放晴。",
+        "7-9": "短時間內不會好轉；可頂風前進，或在此建立營地等到明早。",
+        "6-": "躲避處出問題或天候惡化；標記 XP。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.journey",
+      "glossary_id": "move.journey",
+      "name_en": "Journey",
+      "name_zh": "旅程",
+      "category": "travel",
+      "stat": "none",
+      "trigger": "走安全路線穿越安全或危險地域，在地圖標出目的地。",
+      "outcomes": {
+        "10+": "GM 告知所需時間與路上發生的事；抵達後選一人〈管理糧食〉結算口糧。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "roll": false
+    },
+    {
+      "id": "move.make_camp",
+      "glossary_id": "move.make_camp",
+      "name_en": "Make Camp",
+      "name_zh": "建立營地",
+      "category": "travel",
+      "stat": "none",
+      "trigger": "安頓休息；選一人〈管理糧食〉，危險地域需排守夜，GM 選一名守夜者擲骰。",
+      "outcomes": {
+        "10+": "一夜平安；睡足且吃喝過，治療最大 HP 的一半；XP 足夠可提升等級。",
+        "7-9": "GM 選一：守夜者發現附近的發現、某人睡不安穩、隨從惹麻煩、危險接近（靠近則〈守夜警戒〉）。",
+        "6-": "危險現身；標記 XP。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.manage_provisions",
+      "glossary_id": "move.manage_provisions",
+      "name_en": "Manage Provisions",
+      "name_zh": "管理糧食",
+      "category": "travel",
+      "stat": "wis",
+      "trigger": "為隊伍準備並分配食物。",
+      "outcomes": {
+        "10+": "選一：精打細算減少口糧消耗，或消耗預期份量但食物美味，意猶未盡者下次 +1。",
+        "7-9": "消耗預期份量（營地每人 1 份；旅程每人每天 1 份）。",
+        "6-": "口糧不足或出了岔子；標記 XP。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.navigate",
+      "glossary_id": "move.navigate",
+      "name_en": "Navigate",
+      "name_zh": "辨路領航",
+      "category": "travel",
+      "stat": "int",
+      "trigger": "在危險或陌生地域規劃最佳路線。",
+      "outcomes": {
+        "10+": "避開危險與干擾，行程順利，抵達 GM 選定的地點。",
+        "7-9": "GM 選一：碰上偵查漏看的發現、行進緩慢或偏離路線、或遭遇危險。",
+        "6-": "迷路或撞上危險；標記 XP。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.scout_ahead",
+      "glossary_id": "move.scout_ahead",
+      "name_en": "Scout Ahead",
+      "name_zh": "前方偵查",
+      "category": "travel",
+      "stat": "wis",
+      "trigger": "走在最前頭，留意任何不尋常的事物。",
+      "outcomes": {
+        "10+": "選兩：占得先機、看出地形優勢、有所發現、察覺附近危險的跡象。",
+        "7-9": "選一項。",
+        "6-": "錯過徵兆或驚動了什麼；標記 XP。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "miss_inferred": true
+    },
+    {
+      "id": "move.take_watch",
+      "glossary_id": "move.take_watch",
+      "name_en": "Take Watch",
+      "name_zh": "守夜警戒",
+      "category": "travel",
+      "stat": "wis",
+      "trigger": "守夜時有東西接近。",
+      "outcomes": {
+        "10+": "及時察覺並叫醒所有人準備應對；全隊下次 +1。",
+        "7-9": "成功示警，但沒人來得及準備。",
+        "6-": "接近之物占了先機；標記 XP。"
+      },
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.stay_sharp",
+      "glossary_id": "move.stay_sharp",
+      "name_en": "Stay Sharp",
+      "name_zh": "保持警覺",
+      "category": "travel",
+      "stat": "wis",
+      "trigger": "守夜時有東西接近（《危險荒野》版，適用範圍不限營地；與 UW〈守夜警戒〉並列，桌邊擇一使用）。",
+      "outcomes": {
+        "10+": "及時察覺並警告所有人準備，全隊下次 +1。",
+        "7-9": "發出警報，但沒時間準備。",
+        "6-": "接近者搶得先機；標記 XP。"
+      },
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "move.undertake_perilous_journey",
+      "glossary_id": "move.undertake_perilous_journey",
+      "name_en": "Undertake a Perilous Journey",
+      "name_zh": "踏上危險旅程",
+      "category": "travel",
+      "stat": "none",
+      "trigger": "穿越危險地域且不走安全路線，指出路線或方向。",
+      "outcomes": {
+        "10+": "選一人〈前方偵查〉、一人〈辨路領航〉，依序結算；GM 告知營地前能走多遠。",
+        "7-9": "同左。",
+        "6-": "同左。"
+      },
+      "source": "Uncommon World / The Perilous Wilds",
+      "roll": false
+    }
+  ]
+}

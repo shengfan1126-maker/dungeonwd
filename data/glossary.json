@@ -1,0 +1,1400 @@
+{
+  "version": 2,
+  "language": "zh-TW",
+  "note": "name_zh 為本專案統一採用的繁體中文譯名（2026-12-10 Michael 核准動作組合後依領域反推定版）；aliases 為三本書中出現的其他譯法。",
+  "entries": [
+    {
+      "id": "stat.str",
+      "category": "stat",
+      "name_en": "STR (Strength)",
+      "name_zh": "力量",
+      "aliases": [
+        "力量（STR）"
+      ],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "stat.dex",
+      "category": "stat",
+      "name_en": "DEX (Dexterity)",
+      "name_zh": "敏捷",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "stat.con",
+      "category": "stat",
+      "name_en": "CON (Constitution)",
+      "name_zh": "體質",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "stat.int",
+      "category": "stat",
+      "name_en": "INT (Intelligence)",
+      "name_zh": "智力",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "stat.wis",
+      "category": "stat",
+      "name_en": "WIS (Wisdom)",
+      "name_zh": "智慧",
+      "aliases": [
+        "睿智"
+      ],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "stat.cha",
+      "category": "stat",
+      "name_en": "CHA (Charisma)",
+      "name_zh": "魅力",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.aid",
+      "category": "move:basic",
+      "name_en": "Aid",
+      "name_zh": "援助",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.defy_danger",
+      "category": "move:basic",
+      "name_en": "Defy Danger",
+      "name_zh": "挑戰危險",
+      "aliases": [
+        "對抗危險",
+        "抵抗危險",
+        "違抗危險",
+        "面對危險"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.discern_realities",
+      "category": "move:basic",
+      "name_en": "Discern Realities",
+      "name_zh": "洞察真相",
+      "aliases": [
+        "辨識真實",
+        "辨別實情",
+        "洞察真實"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.flashback",
+      "category": "move:basic",
+      "name_en": "Flashback",
+      "name_zh": "往事回溯",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.interfere",
+      "category": "move:basic",
+      "name_en": "Interfere",
+      "name_zh": "干擾",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.mark_xp",
+      "category": "move:basic",
+      "name_en": "Mark XP",
+      "name_zh": "標記經驗值",
+      "aliases": [
+        "標記 XP"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.parley",
+      "category": "move:basic",
+      "name_en": "Parley",
+      "name_zh": "交涉",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.push_yourself",
+      "category": "move:basic",
+      "name_en": "Push Yourself",
+      "name_zh": "全力以赴",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.spout_lore",
+      "category": "move:basic",
+      "name_en": "Spout Lore",
+      "name_zh": "滔滔不絕",
+      "aliases": [
+        "吐露學識",
+        "傳授知識",
+        "滔滔不絕地談論知識"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.struggle_as_one",
+      "category": "move:basic",
+      "name_en": "Struggle as One",
+      "name_zh": "齊心協力",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.take_advantage",
+      "category": "move:basic",
+      "name_en": "Take Advantage / Disadvantage",
+      "name_zh": "取得優勢／劣勢",
+      "aliases": [
+        "優勢",
+        "劣勢"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.deal_damage",
+      "category": "move:combat",
+      "name_en": "Deal Damage",
+      "name_zh": "造成傷害",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.defend",
+      "category": "move:combat",
+      "name_en": "Defend",
+      "name_zh": "防禦",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.give_chase",
+      "category": "move:combat",
+      "name_en": "Give Chase",
+      "name_zh": "追擊",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.hack_and_slash",
+      "category": "move:combat",
+      "name_en": "Hack & Slash",
+      "name_zh": "近戰攻擊",
+      "aliases": [
+        "砍殺",
+        "砍擊",
+        "劈砍和斬擊"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.last_breath",
+      "category": "move:combat",
+      "name_en": "Last Breath",
+      "name_zh": "最後的呼吸",
+      "aliases": [
+        "最後一口氣"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.mark_debility",
+      "category": "move:combat",
+      "name_en": "Mark Debility",
+      "name_zh": "標記虛弱狀態",
+      "aliases": [
+        "虛弱狀態"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.take_damage",
+      "category": "move:combat",
+      "name_en": "Take Damage",
+      "name_zh": "承受傷害",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.volley",
+      "category": "move:combat",
+      "name_en": "Volley",
+      "name_zh": "齊射",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.carouse",
+      "category": "move:downtime",
+      "name_en": "Carouse",
+      "name_zh": "狂歡",
+      "aliases": [
+        "歡慶"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.end_of_session",
+      "category": "move:downtime",
+      "name_en": "End of Session",
+      "name_zh": "節次結束",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.level_up",
+      "category": "move:downtime",
+      "name_en": "Level Up",
+      "name_zh": "提升等級",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.recover",
+      "category": "move:downtime",
+      "name_en": "Recover",
+      "name_zh": "康復",
+      "aliases": [
+        "恢復"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.steeped_in_lore",
+      "category": "move:downtime",
+      "name_en": "Steeped in Lore",
+      "name_zh": "沉浸傳說",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.i_know_a_guy",
+      "category": "move:settlement",
+      "name_en": "I Know a Guy",
+      "name_zh": "我認識一個人",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.outstanding_warrants",
+      "category": "move:settlement",
+      "name_en": "Outstanding Warrants",
+      "name_zh": "未結通緝令",
+      "aliases": [
+        "未結案件"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.supply",
+      "category": "move:settlement",
+      "name_en": "Supply",
+      "name_zh": "補給",
+      "aliases": [
+        "商品供應"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.call_for_assistance",
+      "category": "move:follower",
+      "name_en": "Call for Assistance",
+      "name_zh": "呼叫協助",
+      "aliases": [
+        "請求協助"
+      ],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.do_their_thing",
+      "category": "move:follower",
+      "name_en": "Do Their Thing",
+      "name_zh": "做他們擅長的事",
+      "aliases": [
+        "各司其職"
+      ],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.order_follower",
+      "category": "move:follower",
+      "name_en": "Order Follower",
+      "name_zh": "命令隨從",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.pay_up",
+      "category": "move:follower",
+      "name_en": "Pay Up",
+      "name_zh": "支付代價",
+      "aliases": [
+        "付清報酬"
+      ],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.recruit",
+      "category": "move:follower",
+      "name_en": "Recruit",
+      "name_zh": "招募",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.watch_them_go",
+      "category": "move:follower",
+      "name_en": "Watch Them Go",
+      "name_zh": "目送離去",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "move.encumbrance",
+      "category": "move:travel",
+      "name_en": "Encumbrance",
+      "name_zh": "負重",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.forage",
+      "category": "move:travel",
+      "name_en": "Forage",
+      "name_zh": "覓食",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.forge_ahead",
+      "category": "move:travel",
+      "name_en": "Forge Ahead",
+      "name_zh": "頂風前進",
+      "aliases": [
+        "頂風前行"
+      ],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.hunker_down",
+      "category": "move:travel",
+      "name_en": "Hunker Down",
+      "name_zh": "躲避天候",
+      "aliases": [
+        "蜷伏躲避"
+      ],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.journey",
+      "category": "move:travel",
+      "name_en": "Journey",
+      "name_zh": "旅程",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.make_camp",
+      "category": "move:travel",
+      "name_en": "Make Camp",
+      "name_zh": "建立營地",
+      "aliases": [
+        "安營扎寨",
+        "安營"
+      ],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.manage_provisions",
+      "category": "move:travel",
+      "name_en": "Manage Provisions",
+      "name_zh": "管理糧食",
+      "aliases": [
+        "管理補給"
+      ],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.navigate",
+      "category": "move:travel",
+      "name_en": "Navigate",
+      "name_zh": "辨路領航",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.scout_ahead",
+      "category": "move:travel",
+      "name_en": "Scout Ahead",
+      "name_zh": "前方偵查",
+      "aliases": [],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "move.take_watch",
+      "category": "move:travel",
+      "name_en": "Take Watch",
+      "name_zh": "守夜警戒",
+      "aliases": [
+        "站崗",
+        "守夜"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "move.undertake_perilous_journey",
+      "category": "move:travel",
+      "name_en": "Undertake a Perilous Journey",
+      "name_zh": "踏上危險旅程",
+      "aliases": [
+        "進行危險旅程",
+        "展開危險旅程"
+      ],
+      "source": "Uncommon World / The Perilous Wilds"
+    },
+    {
+      "id": "term.playbook",
+      "category": "term",
+      "name_en": "Playbook",
+      "name_zh": "職業卡",
+      "aliases": [
+        "職業"
+      ],
+      "source": "Dungeon World / Uncommon World"
+    },
+    {
+      "id": "term.move",
+      "category": "term",
+      "name_en": "Move",
+      "name_zh": "動作",
+      "aliases": [],
+      "source": "Dungeon World"
+    },
+    {
+      "id": "term.basic_move",
+      "category": "term",
+      "name_en": "Basic Move",
+      "name_zh": "基本動作",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "term.gm_move",
+      "category": "term",
+      "name_en": "GM Move",
+      "name_zh": "GM 動作",
+      "aliases": [
+        "GM 做出一次動作"
+      ],
+      "source": "Dungeon World / The Perilous Wilds"
+    },
+    {
+      "id": "term.soft_move",
+      "category": "term",
+      "name_en": "Soft Move",
+      "name_zh": "軟性動作",
+      "aliases": [
+        "溫和的動作"
+      ],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.hard_move",
+      "category": "term",
+      "name_en": "Hard Move",
+      "name_zh": "強硬動作",
+      "aliases": [
+        "嚴峻的動作"
+      ],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.hold",
+      "category": "term",
+      "name_en": "Hold",
+      "name_zh": "持點",
+      "aliases": [
+        "掌握",
+        "持有",
+        "掌握值"
+      ],
+      "source": "The Perilous Wilds / Uncommon World"
+    },
+    {
+      "id": "term.plus1_forward",
+      "category": "term",
+      "name_en": "+1 Forward",
+      "name_zh": "下次 +1",
+      "aliases": [
+        "+1 前進",
+        "前進加值",
+        "後續優勢"
+      ],
+      "source": "The Perilous Wilds / Uncommon World"
+    },
+    {
+      "id": "term.plus1_ongoing",
+      "category": "term",
+      "name_en": "+1 Ongoing",
+      "name_zh": "持續 +1",
+      "aliases": [
+        "持續"
+      ],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.advantage",
+      "category": "term",
+      "name_en": "Advantage",
+      "name_zh": "優勢",
+      "aliases": [
+        "取得優勢"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "term.disadvantage",
+      "category": "term",
+      "name_en": "Disadvantage",
+      "name_zh": "劣勢",
+      "aliases": [
+        "取得劣勢"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "term.xp",
+      "category": "term",
+      "name_en": "XP (Experience)",
+      "name_zh": "經驗值",
+      "aliases": [
+        "XP"
+      ],
+      "source": "Dungeon World"
+    },
+    {
+      "id": "term.hp",
+      "category": "term",
+      "name_en": "HP (Hit Points)",
+      "name_zh": "生命值",
+      "aliases": [
+        "HP"
+      ],
+      "source": "Dungeon World"
+    },
+    {
+      "id": "term.armor",
+      "category": "term",
+      "name_en": "Armor",
+      "name_zh": "護甲",
+      "aliases": [],
+      "source": "Dungeon World"
+    },
+    {
+      "id": "term.damage_die",
+      "category": "term",
+      "name_en": "Damage Die",
+      "name_zh": "傷害骰",
+      "aliases": [],
+      "source": "Dungeon World"
+    },
+    {
+      "id": "term.debility",
+      "category": "term",
+      "name_en": "Debility",
+      "name_zh": "虛弱狀態",
+      "aliases": [
+        "負面狀態",
+        "減益"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "term.drive",
+      "category": "term",
+      "name_en": "Drive",
+      "name_zh": "驅動",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "term.alignment",
+      "category": "term",
+      "name_en": "Alignment",
+      "name_zh": "陣營",
+      "aliases": [
+        "立場",
+        "定位"
+      ],
+      "source": "Dungeon World"
+    },
+    {
+      "id": "term.bond",
+      "category": "term",
+      "name_en": "Bond",
+      "name_zh": "羈絆",
+      "aliases": [
+        "紐帶",
+        "聯繫"
+      ],
+      "source": "Dungeon World / Uncommon World"
+    },
+    {
+      "id": "term.background",
+      "category": "term",
+      "name_en": "Background",
+      "name_zh": "出身背景",
+      "aliases": [
+        "背景"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "term.compendium_class",
+      "category": "term",
+      "name_en": "Compendium Class",
+      "name_zh": "進階職業",
+      "aliases": [
+        "綜合職業"
+      ],
+      "source": "The Perilous Wilds / Uncommon World"
+    },
+    {
+      "id": "term.advanced_move",
+      "category": "term",
+      "name_en": "Advanced Move",
+      "name_zh": "進階動作",
+      "aliases": [],
+      "source": "Dungeon World"
+    },
+    {
+      "id": "term.front",
+      "category": "term",
+      "name_en": "Front",
+      "name_zh": "戰線",
+      "aliases": [
+        "陣線",
+        "前沿"
+      ],
+      "source": "Dungeon World / The Perilous Wilds"
+    },
+    {
+      "id": "term.grim_portent",
+      "category": "term",
+      "name_en": "Grim Portent",
+      "name_zh": "不祥預兆",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.impending_doom",
+      "category": "term",
+      "name_en": "Impending Doom",
+      "name_zh": "臨頭大難",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.steading",
+      "category": "term",
+      "name_en": "Steading",
+      "name_zh": "聚落",
+      "aliases": [
+        "定居點"
+      ],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.region",
+      "category": "term",
+      "name_en": "Region",
+      "name_zh": "地域",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.area",
+      "category": "term",
+      "name_en": "Area",
+      "name_zh": "區域",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.site",
+      "category": "term",
+      "name_en": "Site",
+      "name_zh": "地點",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.place",
+      "category": "term",
+      "name_en": "Place",
+      "name_zh": "場所",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.almanac",
+      "category": "term",
+      "name_en": "Almanac",
+      "name_zh": "地誌",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.connector",
+      "category": "term",
+      "name_en": "Connector",
+      "name_zh": "通路",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.discovery",
+      "category": "term",
+      "name_en": "Discovery",
+      "name_zh": "發現",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.danger",
+      "category": "term",
+      "name_en": "Danger",
+      "name_zh": "危險",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.follower",
+      "category": "term",
+      "name_en": "Follower",
+      "name_zh": "隨從",
+      "aliases": [
+        "跟隨者"
+      ],
+      "source": "The Perilous Wilds / Uncommon World"
+    },
+    {
+      "id": "term.quality",
+      "category": "term",
+      "name_en": "Quality",
+      "name_zh": "品質",
+      "aliases": [
+        "素質"
+      ],
+      "source": "The Perilous Wilds / Uncommon World"
+    },
+    {
+      "id": "term.loyalty",
+      "category": "term",
+      "name_en": "Loyalty",
+      "name_zh": "忠誠",
+      "aliases": [
+        "忠誠度"
+      ],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.cost",
+      "category": "term",
+      "name_en": "Cost",
+      "name_zh": "代價",
+      "aliases": [
+        "成本",
+        "費用",
+        "報酬"
+      ],
+      "source": "The Perilous Wilds / Uncommon World"
+    },
+    {
+      "id": "term.instinct",
+      "category": "term",
+      "name_en": "Instinct",
+      "name_zh": "本能",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.load",
+      "category": "term",
+      "name_en": "Load",
+      "name_zh": "負載",
+      "aliases": [
+        "負荷",
+        "承載量"
+      ],
+      "source": "Dungeon World / Uncommon World"
+    },
+    {
+      "id": "term.rations",
+      "category": "term",
+      "name_en": "Rations",
+      "name_zh": "口糧",
+      "aliases": [],
+      "source": "Dungeon World"
+    },
+    {
+      "id": "term.tag",
+      "category": "term",
+      "name_en": "Tag",
+      "name_zh": "標籤",
+      "aliases": [],
+      "source": "Dungeon World / The Perilous Wilds"
+    },
+    {
+      "id": "tag.solitary",
+      "category": "tag",
+      "name_en": "Solitary",
+      "name_zh": "〔單獨〕",
+      "aliases": [
+        "獨居"
+      ],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "tag.group",
+      "category": "tag",
+      "name_en": "Group",
+      "name_zh": "〔群體〕",
+      "aliases": [
+        "小群",
+        "〔集團〕"
+      ],
+      "source": "The Perilous Wilds / Uncommon World"
+    },
+    {
+      "id": "tag.horde",
+      "category": "tag",
+      "name_en": "Horde",
+      "name_zh": "〔成群〕",
+      "aliases": [
+        "大群"
+      ],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "tag.hand",
+      "category": "tag",
+      "name_en": "Hand",
+      "name_zh": "〔貼身〕",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "tag.close",
+      "category": "tag",
+      "name_en": "Close",
+      "name_zh": "〔近身〕",
+      "aliases": [
+        "近戰",
+        "近距離"
+      ],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "tag.reach",
+      "category": "tag",
+      "name_en": "Reach",
+      "name_zh": "〔及遠〕",
+      "aliases": [
+        "觸及",
+        "攻擊距離"
+      ],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "tag.near",
+      "category": "tag",
+      "name_en": "Near",
+      "name_zh": "〔短程〕",
+      "aliases": [
+        "近程",
+        "短距"
+      ],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "tag.far",
+      "category": "tag",
+      "name_en": "Far",
+      "name_zh": "〔遠程〕",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "tag.messy",
+      "category": "tag",
+      "name_en": "Messy",
+      "name_zh": "〔血腥〕",
+      "aliases": [
+        "凌亂",
+        "髒亂",
+        "撕裂",
+        "〔毀亂〕"
+      ],
+      "source": "The Perilous Wilds / Uncommon World"
+    },
+    {
+      "id": "tag.forceful",
+      "category": "tag",
+      "name_en": "Forceful",
+      "name_zh": "〔強力〕",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "tag.piercing",
+      "category": "tag",
+      "name_en": "Piercing",
+      "name_zh": "〔穿透〕",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "debility.weak",
+      "category": "debility",
+      "name_en": "Weak (STR -1)",
+      "name_zh": "力竭",
+      "aliases": [
+        "虛弱"
+      ],
+      "source": "Dungeon World（Lee 譯） / Uncommon World"
+    },
+    {
+      "id": "debility.shaky",
+      "category": "debility",
+      "name_en": "Shaky (DEX -1)",
+      "name_zh": "顫抖",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / Uncommon World"
+    },
+    {
+      "id": "debility.sick",
+      "category": "debility",
+      "name_en": "Sick (CON -1)",
+      "name_zh": "疾病",
+      "aliases": [
+        "生病"
+      ],
+      "source": "Dungeon World（Lee 譯） / Uncommon World"
+    },
+    {
+      "id": "debility.stunned",
+      "category": "debility",
+      "name_en": "Stunned (INT -1)",
+      "name_zh": "眩暈",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / Uncommon World"
+    },
+    {
+      "id": "debility.confused",
+      "category": "debility",
+      "name_en": "Confused (WIS -1)",
+      "name_zh": "困惑",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / Uncommon World"
+    },
+    {
+      "id": "debility.scarred",
+      "category": "debility",
+      "name_en": "Scarred (CHA -1)",
+      "name_zh": "疤痕",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / Uncommon World"
+    },
+    {
+      "id": "alignment.lawful",
+      "category": "alignment",
+      "name_en": "Lawful",
+      "name_zh": "守序",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "alignment.chaotic",
+      "category": "alignment",
+      "name_en": "Chaotic",
+      "name_zh": "混亂",
+      "aliases": [
+        "混沌"
+      ],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "alignment.good",
+      "category": "alignment",
+      "name_en": "Good",
+      "name_zh": "善良",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "alignment.evil",
+      "category": "alignment",
+      "name_en": "Evil",
+      "name_zh": "邪惡",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "alignment.neutral",
+      "category": "alignment",
+      "name_en": "Neutral",
+      "name_zh": "中立",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.alignment_goal",
+      "category": "term",
+      "name_en": "Alignment Goal",
+      "name_zh": "陣營目標",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / Uncommon World"
+    },
+    {
+      "id": "term.drive_goal",
+      "category": "term",
+      "name_en": "Drive Goal",
+      "name_zh": "驅動目標",
+      "aliases": [
+        "每節目標"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "term.steading_prosperity",
+      "category": "term",
+      "name_en": "Prosperity (steading track)",
+      "name_zh": "繁榮度",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.steading_population",
+      "category": "term",
+      "name_en": "Population (steading track)",
+      "name_zh": "人口",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.steading_defenses",
+      "category": "term",
+      "name_en": "Defenses (steading track)",
+      "name_zh": "防禦",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "steading.prosperity.dirt",
+      "category": "steading",
+      "name_en": "Prosperity: Dirt",
+      "name_zh": "赤貧",
+      "aliases": [
+        "無物可售"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.prosperity.poor",
+      "category": "steading",
+      "name_en": "Prosperity: Poor",
+      "name_zh": "貧困",
+      "aliases": [
+        "貧窮"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.prosperity.moderate",
+      "category": "steading",
+      "name_en": "Prosperity: Moderate",
+      "name_zh": "普通",
+      "aliases": [
+        "中等"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.prosperity.wealthy",
+      "category": "steading",
+      "name_en": "Prosperity: Wealthy",
+      "name_zh": "富裕",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.prosperity.rich",
+      "category": "steading",
+      "name_en": "Prosperity: Rich",
+      "name_zh": "豪富",
+      "aliases": [
+        "富有"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.population.exodus",
+      "category": "steading",
+      "name_en": "Population: Exodus",
+      "name_zh": "流失",
+      "aliases": [
+        "衰退"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.population.shrinking",
+      "category": "steading",
+      "name_en": "Population: Shrinking",
+      "name_zh": "萎縮",
+      "aliases": [
+        "衰退"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.population.steady",
+      "category": "steading",
+      "name_en": "Population: Steady",
+      "name_zh": "穩定",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.population.growing",
+      "category": "steading",
+      "name_en": "Population: Growing",
+      "name_zh": "成長",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.population.booming",
+      "category": "steading",
+      "name_en": "Population: Booming",
+      "name_zh": "爆滿",
+      "aliases": [
+        "興盛",
+        "繁榮"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.defenses.none",
+      "category": "steading",
+      "name_en": "Defenses: None",
+      "name_zh": "無防禦",
+      "aliases": [
+        "無"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.defenses.militia",
+      "category": "steading",
+      "name_en": "Defenses: Militia",
+      "name_zh": "民兵",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.defenses.watch",
+      "category": "steading",
+      "name_en": "Defenses: Watch",
+      "name_zh": "哨兵",
+      "aliases": [
+        "巡守"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.defenses.guard",
+      "category": "steading",
+      "name_en": "Defenses: Guard",
+      "name_zh": "守衛",
+      "aliases": [
+        "衛隊"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.defenses.garrison",
+      "category": "steading",
+      "name_en": "Defenses: Garrison",
+      "name_zh": "駐軍",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.defenses.battalion",
+      "category": "steading",
+      "name_en": "Defenses: Battalion",
+      "name_zh": "營級",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "steading.defenses.legion",
+      "category": "steading",
+      "name_en": "Defenses: Legion",
+      "name_zh": "軍團",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "term.minus1_forward",
+      "category": "term",
+      "name_en": "-1 Forward",
+      "name_zh": "下次 -1",
+      "aliases": [
+        "-1 前進"
+      ],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.minus1_ongoing",
+      "category": "term",
+      "name_en": "-1 Ongoing",
+      "name_zh": "持續 -1",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.coin",
+      "category": "term",
+      "name_en": "Coin",
+      "name_zh": "錢幣",
+      "aliases": [
+        "硬幣"
+      ],
+      "source": "Uncommon World / Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.ammunition",
+      "category": "term",
+      "name_en": "Ammunition",
+      "name_zh": "彈藥",
+      "aliases": [],
+      "source": "Uncommon World / Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.black_gates_of_death",
+      "category": "term",
+      "name_en": "Black Gates of Death",
+      "name_zh": "死亡黑門",
+      "aliases": [
+        "黑門"
+      ],
+      "source": "Uncommon World / Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.death",
+      "category": "term",
+      "name_en": "Death (the Reaper)",
+      "name_zh": "死神",
+      "aliases": [],
+      "source": "Uncommon World / Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.reputation",
+      "category": "term",
+      "name_en": "Reputation",
+      "name_zh": "名聲",
+      "aliases": [
+        "聲望"
+      ],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "term.cover",
+      "category": "term",
+      "name_en": "Cover",
+      "name_zh": "掩蔽",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "term.valuable_item",
+      "category": "term",
+      "name_en": "Valuable Item",
+      "name_zh": "貴重物品",
+      "aliases": [],
+      "source": "Uncommon World"
+    },
+    {
+      "id": "term.leverage",
+      "category": "term",
+      "name_en": "Leverage",
+      "name_zh": "籌碼",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.stakes_questions",
+      "category": "term",
+      "name_en": "Stakes Questions",
+      "name_zh": "關鍵問題",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.cast",
+      "category": "term",
+      "name_en": "Cast (front)",
+      "name_zh": "角色表",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "term.impulse",
+      "category": "term",
+      "name_en": "Impulse (danger)",
+      "name_zh": "衝動",
+      "aliases": [
+        "動機",
+        "動因"
+      ],
+      "source": "Dungeon World（Lee 譯） / The Perilous Wilds"
+    },
+    {
+      "id": "term.hazard",
+      "category": "term",
+      "name_en": "Hazard",
+      "name_zh": "危害",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    },
+    {
+      "id": "term.hireling",
+      "category": "term",
+      "name_en": "Hireling",
+      "name_zh": "僱傭兵",
+      "aliases": [],
+      "source": "Dungeon World（Lee 譯）"
+    },
+    {
+      "id": "move.stay_sharp",
+      "category": "move:travel",
+      "name_en": "Stay Sharp",
+      "name_zh": "保持警覺",
+      "aliases": [],
+      "source": "The Perilous Wilds"
+    }
+  ]
+}

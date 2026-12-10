@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地城世界 — 個人 PbtA 遊戲原型</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>⚔️ 地城世界</h1>
+  <p class="sub">Dungeon World × 非凡世界 × 危險荒野 — 個人非商用原型 v0.1</p>
+</header>
+<main>
+  <section class="card" id="sheet">
+    <h2>角色紙</h2>
+    <div class="grid2">
+      <label>角色名稱<input id="c-name" type="text" placeholder="例如：艾莉絲"></label>
+      <label>職業卡<input id="c-class" type="text" placeholder="例如：戰士、吟遊詩人、遊俠"></label>
+      <label>等級<input id="c-level" type="number" min="1" max="10" value="1"></label>
+      <label>經驗值 XP<input id="c-xp" type="number" min="0" value="0"></label>
+      <label>目前生命值 HP<input id="c-hp" type="number" value="20"></label>
+      <label>最大生命值<input id="c-hpmax" type="number" min="1" value="20"></label>
+      <label>護甲<input id="c-armor" type="number" min="0" value="0"></label>
+      <label>傷害骰
+        <select id="c-damage">
+          <option>d4</option><option>d6</option><option selected>d8</option><option>d10</option><option>d12</option>
+        </select>
+      </label>
+    </div>
+    <h3>屬性修正值 <span class="hint">（非凡世界：起始分配 +2、+1、+1、0、0、−1）</span></h3>
+    <div class="stats" id="stats"></div>
+    <div class="row">
+      <button id="btn-heal" type="button">康復（回復一半 HP）</button>
+      <button id="btn-reset" type="button" class="danger">重設角色</button>
+    </div>
+    <p class="hint" id="level-hint"></p>
+  </section>
+
+  <section class="card" id="roller">
+    <h2>動作擲骰</h2>
+    <label>選擇動作
+      <select id="move-select"></select>
+    </label>
+    <div id="move-info" class="move-info"></div>
+    <div class="grid2">
+      <label id="stat-wrap">使用屬性
+        <select id="roll-stat"></select>
+      </label>
+      <label>額外修正<input id="roll-mod" type="number" value="0"></label>
+      <label>優勢／劣勢
+        <select id="roll-adv">
+          <option value="0">無</option>
+          <option value="1">取得優勢（3d6 取最高兩顆）</option>
+          <option value="-1">取得劣勢（3d6 取最低兩顆）</option>
+        </select>
+      </label>
+      <label class="check"><input id="roll-xp" type="checkbox" checked> 擲出 6− 時自動標記 XP</label>
+    </div>
+    <button id="btn-roll" type="button" class="primary">🎲 擲 2d6</button>
+    <div id="result" class="result" aria-live="polite"></div>
+  </section>
+
+  <section class="card" id="browser">
+    <h2>動作瀏覽</h2>
+    <div class="row">
+      <input id="move-search" type="search" placeholder="搜尋動作名稱（中文或英文）…">
+      <select id="move-cat">
+        <option value="">全部類別</option>
+        <option value="basic">基本動作</option>
+        <option value="combat">戰鬥動作</option>
+        <option value="downtime">休整動作</option>
+        <option value="settlement">聚落動作</option>
+        <option value="follower">隨從動作</option>
+        <option value="travel">旅行動作</option>
+      </select>
+    </div>
+    <ul id="move-list"></ul>
+  </section>
+
+  <section class="card" id="log-card">
+    <h2>擲骰紀錄</h2>
+    <div class="row"><button id="btn-clear-log" type="button">清除紀錄</button></div>
+    <ul id="log"></ul>
+  </section>
+</main>
+<footer>
+  <p>個人非商用同人專案，與原作者及出版社無隸屬關係。規則來源與授權見 README。</p>
+</footer>
+<script src="data/moves-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
